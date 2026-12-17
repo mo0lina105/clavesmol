@@ -17,3 +17,28 @@
   --color-primary-600: 79 131 255;
   --color-primary-700: 124 159 255;
 }
+
+/* Logo MOL en el encabezado de login/registro (reemplaza el SVG integrado de Vaultwarden) */
+bit-landing-header a bit-svg svg {
+  display: none !important;
+}
+bit-landing-header a bit-svg {
+  display: block !important;
+  width: 100%;
+  height: 40px;
+  background: url("../images/logo.svg") no-repeat left center / contain;
+}
+.theme_dark bit-landing-header a bit-svg {
+  background-image: url("../images/logo-white.svg");
+}
+
+/* Logo MOL en el menú lateral de la bóveda */
+bit-nav-logo bit-svg svg {
+  display: none !important;
+}
+bit-nav-logo bit-svg {
+  display: block !important;
+  width: 100%;
+  height: 36px;
+  background: url("../images/logo-white.svg") no-repeat left center / contain;
+}
