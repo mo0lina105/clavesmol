@@ -7,7 +7,7 @@ si lo solicitan.
 
 ## Cambios frente al original
 
-1. **Marca MOL en la interfaz**: `docker/branding/web-vault/` reemplaza logos, iconos y
+1. **Marca MOL en la interfaz**: `docker/branding/boveda-mol/` reemplaza logos, iconos y
    favicons de la bóveda web; `src/static/templates/scss/user.vaultwarden.scss.hbs`
    aplica el color de acento MOL (#2563ff); iconos del panel de administración en
    `src/static/images/`.

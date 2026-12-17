@@ -223,7 +223,7 @@ COPY docker/healthcheck.sh docker/start.sh /
 
 COPY --from=vault /web-vault ./web-vault
 # Marca MOL: reemplaza logos e iconos de la boveda web
-COPY docker/branding/web-vault/ ./web-vault/
+COPY docker/branding/boveda-mol/ ./web-vault/
 COPY --from=build /app/target/final/vaultwarden .
 
 HEALTHCHECK --interval=60s --timeout=10s CMD ["/healthcheck.sh"]
