@@ -14,3 +14,6 @@
 !Cargo.toml
 !rustfmt.toml
 !rust-toolchain.toml
+
+# MOL Ingenieria: archivos de marca para la boveda web
+!docker/branding
